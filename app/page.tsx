@@ -5,61 +5,51 @@ import KisaFooter from "@/components/KisaFooter";
 import { email, experience, services, stats } from "@/lib/kisa-redesign";
 
 const logoItems = [
-  {
-    src: "/images/the-crimson-pr.png",
-    alt: "The Crimson PR",
-    href: "#experience",
-  },
-  {
-    src: "/images/echooo-ai.png",
-    alt: "Echooo AI",
-    href: "#experience",
-  },
-  {
-    src: "/images/flint-global.png",
-    alt: "Flint Global",
-    href: "#experience",
-  },
-  {
-    src: "/images/erasmus-mundus-association.png",
-    alt: "Erasmus Mundus Association",
-    href: "#story",
-  },
-  {
-    src: "/images/ai-founder-review.png",
-    alt: "AI Founder Review",
-    href: "https://aifounderreview.com/",
-  },
+  { src: "/images/the-crimson-pr.png", alt: "The Crimson PR", href: "#experience" },
+  { src: "/images/echooo-ai.png", alt: "Echooo AI", href: "#experience" },
+  { src: "/images/flint-global.png", alt: "Flint Global", href: "#experience" },
+  { src: "/images/erasmus-mundus-association.png", alt: "Erasmus Mundus Association", href: "#story" },
+  { src: "/images/ai-founder-review.png", alt: "AI Founder Review", href: "https://aifounderreview.com/" },
+];
+
+const impactNumbers = [
+  { value: "100+", label: "Creator Campaigns", text: "Managed large-scale influencer projects across multiple tiers." },
+  { value: "10M+", label: "Impressions", text: "Delivered by the Embrace Ramadan campaign in 15 days." },
+  { value: "48%", label: "Engagement", text: "Achieved through authentic, message-driven creator content." },
+  { value: "300+", label: "Influencers", text: "Managed through always-on affiliate and creator programs." },
+  { value: "75+", label: "Creators Across Regions", text: "Across Dubai, Pakistan and Indonesia." },
+  { value: "50+", label: "STEM Founders", text: "Supported through PR and media placement strategy." },
+];
+
+const campaignHighlights = [
+  { title: "Embrace", desc: "Award-winning Ramadan campaign addressing cultural taboos around menstruation with 10M+ impressions in 15 days." },
+  { title: "Rose Petal", desc: "Kid-driven hygiene campaign with 100+ child creators promoting healthy habits through relatable content." },
+  { title: "IGI Life Insurance", desc: "Storytelling campaigns focused on family security and financial planning." },
+  { title: "Fintech", desc: "Influencer-led crypto education, user onboarding, podcast management and creator operations." },
+  { title: "Jaecoo & OMODA", desc: "Automotive launch campaigns with PakWheels, influencer test drives, live event coverage and social storytelling." },
+  { title: "Affiliate Program", desc: "12-month always-on affiliate program managing 300+ influencers across TikTok and Instagram." },
 ];
 
 const mediaPlatforms = [
+  { icon: "AR", name: "AI Founder Review", handle: "aifounderreview.com · founder & editor", badge: "My Media Co.", href: "https://aifounderreview.com/" },
+  { icon: "SF", name: "SUNO FM", handle: "Podcast conversations and media appearances", badge: "Media", href: "/speaking" },
+  { icon: "IG", name: "Instagram", handle: "@kisafateema", badge: "Creator", href: "https://www.instagram.com/kisafateema/" },
+  { icon: "LI", name: "LinkedIn", handle: "linkedin.com/in/kisafatima", badge: "Active", href: "https://www.linkedin.com/in/kisafatima/" },
+  { icon: "AI", name: "AI Time Journal", handle: "Published contributor", badge: "Published", href: "https://aitimejournal.com/profile/kisa-fatima" },
+];
+
+const testimonials = [
   {
-    icon: "AR",
-    name: "AI Founder Review",
-    handle: "aifounderreview.com · founder & editor",
-    badge: "My Media Co.",
-    href: "https://aifounderreview.com/",
+    name: "Heather Arnold",
+    text: "Kisa is one of the most determined, passionate, and dedicated individuals I have ever met. Her strategic thinking and execution excellence are unmatched.",
   },
   {
-    icon: "IG",
-    name: "Instagram",
-    handle: "@kisafateema",
-    badge: "Creator",
-    href: "https://www.instagram.com/kisafateema/",
+    name: "Sarim Nadeem",
+    text: "Kisa’s PR strategy got me featured in Forbes and positioned me as a thought leader in the tech space.",
   },
   {
-    icon: "LI",
-    name: "LinkedIn",
-    handle: "linkedin.com/in/kisafatima",
-    badge: "Active",
-    href: "https://www.linkedin.com/in/kisafatima/",
-  },
-  {
-    icon: "AI",
-    name: "AI Time Journal",
-    handle: "Published contributor",
-    badge: "Published",
-    href: "https://aitimejournal.com/profile/kisa-fatima",
+    name: "Saira Khan",
+    text: "The Ramadan campaign Kisa led was transformative. She tackled a sensitive cultural topic with authenticity and reached 10M+ impressions in 15 days.",
   },
 ];
 
@@ -77,9 +67,9 @@ export default function Home() {
           </h1>
 
           <p className="hero-sub">
-            Ten years. Four hundred creators. One campaign that hit 10 million
-            people in 15 days. I am not a job title — I&apos;m the person who
-            makes things actually happen.
+            Ten years. Hundreds of creators. Campaigns across Pakistan, UAE and
+            Indonesia. I am not a job title — I&apos;m the person who makes
+            things actually happen.
           </p>
 
           <div className="hero-btns">
@@ -116,17 +106,10 @@ export default function Home() {
 
       <section className="logos-band">
         <div className="logos-label">Worked with</div>
-
         <div className="logos-row">
           {logoItems.map((logo) =>
             logo.href.startsWith("http") ? (
-              <a
-                key={logo.alt}
-                href={logo.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="logo-pill"
-              >
+              <a key={logo.alt} href={logo.href} target="_blank" rel="noopener noreferrer" className="logo-pill">
                 <Image src={logo.src} alt={logo.alt} width={150} height={54} />
               </a>
             ) : (
@@ -141,16 +124,13 @@ export default function Home() {
       <section id="story" className="story-section">
         <div className="story-left">
           <div className="story-eyebrow">My Story</div>
-
           <h2 className="story-h2">
             Started in science. Ended up <em>everywhere.</em>
           </h2>
-
           <p className="story-pull">
             Life is too short to only learn one thing. So I decided to learn
             everything that matters and get really, really good at all of it.
           </p>
-
           <span className="story-tag">
             Pakistan · Italy · Denmark · Dubai · Remote
           </span>
@@ -176,16 +156,13 @@ export default function Home() {
           </p>
 
           <p>
-            For eight years, I poured that energy into the{" "}
-            <strong>Erasmus Mundus Association</strong>. I wrote newsletters,
-            led creative outreach, and helped shape campaigns that spoke to
-            students across continents.
+            Living and working across Pakistan, Italy, Denmark and Dubai shaped
+            how I think about business, media and community.
           </p>
 
           <p>
-            Then I moved into marketing not because I needed to pivot, but
-            because I was{" "}
-            <em>already doing it better than people trained for it.</em>
+            Every campaign, every piece of writing and every system I build
+            reflects a global perspective grounded in execution.
           </p>
         </div>
       </section>
@@ -243,9 +220,13 @@ export default function Home() {
           </h3>
 
           <p>
-            This isn&apos;t a career. It&apos;s a creative practice. Every
-            campaign, every piece of writing, every system I build is my safe
-            space.
+            Living and working across Pakistan, Italy, Denmark and Dubai has
+            shaped how I think about business, media and community.
+          </p>
+
+          <p>
+            Every campaign, every piece of writing and every system I build
+            reflects a global perspective grounded in execution.
           </p>
         </div>
 
@@ -285,21 +266,29 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="proof-section">
+        <p className="eyebrow">Impact in Numbers</p>
+
+        <h2 className="section-h2">
+          Proof that the work <em>actually moved.</em>
+        </h2>
+
+        <div className="proof-grid">
+          {impactNumbers.map((item) => (
+            <article className="proof-card" key={item.label}>
+              <h3>{item.value}</h3>
+              <p className="proof-label">{item.label}</p>
+              <p className="proof-text">{item.text}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <section className="edu-banner">
         <div className="edu-logo-wrap">
-          <Image
-            src="/images/erasmus-mundus.png"
-            alt="Erasmus Mundus"
-            width={120}
-            height={60}
-          />
+          <Image src="/images/erasmus-mundus.png" alt="Erasmus Mundus" width={120} height={60} />
           <div className="edu-divider" />
-          <Image
-            src="/images/erasmus-mundus-association.png"
-            alt="Erasmus Mundus Association"
-            width={120}
-            height={60}
-          />
+          <Image src="/images/erasmus-mundus-association.png" alt="Erasmus Mundus Association" width={120} height={60} />
         </div>
 
         <div className="edu-text">
@@ -342,6 +331,23 @@ export default function Home() {
                 {item.badge && <span className="exp-badge">{item.badge}</span>}
               </div>
             </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="proof-section proof-section-alt">
+        <p className="eyebrow">Selected Campaigns</p>
+
+        <h2 className="section-h2">
+          Campaigns across brands, creators and <em>real audiences.</em>
+        </h2>
+
+        <div className="campaign-grid">
+          {campaignHighlights.map((campaign) => (
+            <article className="campaign-card" key={campaign.title}>
+              <h3>{campaign.title}</h3>
+              <p>{campaign.desc}</p>
+            </article>
           ))}
         </div>
       </section>
@@ -389,15 +395,15 @@ export default function Home() {
           </h2>
 
           <p className="creator-p">
-            I run <strong>AI Founder Review</strong>, a media publication
-            covering the people building the future of AI. Founder spotlights,
-            leadership stories, and what it actually takes to build in the AI
-            space.
+            I run <strong>AI Founder Review</strong>, contribute to public
+            conversations around AI and the creator economy, and use media,
+            podcasts and writing to explore how people and technology shape the
+            future of work.
           </p>
 
           <p className="creator-p">
             I also create across social, sharing real, unfiltered ideas on
-            marketing, operations, and the creator economy.
+            marketing, operations, AI and the creator economy.
           </p>
 
           <Link href="/media" className="btn-blue">
@@ -410,8 +416,8 @@ export default function Home() {
             <a
               key={item.name}
               href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={item.href.startsWith("http") ? "_blank" : undefined}
+              rel={item.href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="media-row"
             >
               <span className="media-icon">{item.icon}</span>
@@ -433,23 +439,15 @@ export default function Home() {
         </h2>
 
         <div className="writing-editorial-grid">
-          <a
-            className="writing-feature-card"
-            href="https://www.em-a.eu/post/hoem-kisa-fatima"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <p className="wc-pub">
-              Erasmus Mundus Association · Humans of Erasmus Mundus · Jun 2019
-            </p>
+          <a className="writing-feature-card" href="https://www.em-a.eu/post/hoem-kisa-fatima" target="_blank" rel="noopener noreferrer">
+            <p className="wc-pub">Erasmus Mundus Association · Humans of Erasmus Mundus · Jun 2019</p>
             <h3 className="wc-title">
               Kisa Fatima, Pakistan: Mediterranean Forestry and Natural
               Resources Management (MEDFOR)
             </h3>
             <p className="wc-desc">
               A personal essay on independence, womanhood, and what it means to
-              stop seeking permission to exist fully. Written for the Humans of
-              Erasmus Mundus series.
+              stop seeking permission to exist fully.
             </p>
             <span className="writing-link">Read full piece on EMA →</span>
           </a>
@@ -462,42 +460,57 @@ export default function Home() {
             <p>Kisa Fatima, writing for EMA</p>
           </div>
 
-          <a
-            className="writing-blue-card"
-            href="https://aifounderreview.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a className="writing-blue-card" href="https://aifounderreview.com/" target="_blank" rel="noopener noreferrer">
             <p className="wc-pub">AI Founder Review · Founder & Editor</p>
             <h3 className="wc-title">
               The #1 source for AI founder news, leadership and entrepreneurship
             </h3>
             <p className="wc-desc">
               I founded and run this publication spotlighting the people
-              building AI. Their stories, decisions, and what it really takes to
-              lead in this space.
+              building AI.
             </p>
             <span className="writing-link">Visit AI Founder Review →</span>
           </a>
 
-          <a
-            className="writing-feature-card"
-            href="https://aitimejournal.com/profile/kisa-fatima"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
+          <a className="writing-feature-card" href="https://aitimejournal.com/profile/kisa-fatima" target="_blank" rel="noopener noreferrer">
             <p className="wc-pub">AI Time Journal · Published Contributor</p>
             <h3 className="wc-title">
               On AI, automation, and what it means for the people doing the
               actual work
             </h3>
             <p className="wc-desc">
-              Published contributor covering the intersection of artificial
-              intelligence, business operations, and human systems.
+              Published contributor covering artificial intelligence, business
+              operations and human systems.
             </p>
             <span className="writing-link">Read AI Time Journal profile →</span>
           </a>
         </div>
+      </section>
+
+      <section className="testimonial-section">
+        <p className="eyebrow">What People Say</p>
+
+        <h2 className="section-h2">
+          Credibility from people who have <em>seen the work.</em>
+        </h2>
+
+        <div className="testimonial-grid">
+          {testimonials.map((item) => (
+            <article className="testimonial-card" key={item.name}>
+              <p>“{item.text}”</p>
+              <h3>{item.name}</h3>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="credibility-strip">
+        <span>THE CRIMSON PR</span>
+        <span>ECHOOO AI</span>
+        <span>FLINT GLOBAL</span>
+        <span>ERASMUS MUNDUS</span>
+        <span>AI FOUNDER REVIEW</span>
+        <span>SUNO FM</span>
       </section>
 
       <section id="contact" className="cta-section">

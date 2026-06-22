@@ -539,3 +539,167 @@ html{scroll-behavior:smooth}body{font-family:var(--sans);background:var(--cream)
   min-height: 600px;
   overflow: hidden;
 }
+.proof-section,
+.testimonial-section {
+  padding: 7rem 5rem;
+  background: var(--white);
+}
+
+.proof-section-alt {
+  background: var(--cream);
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 3.5rem;
+  background: var(--red-light);
+}
+
+.proof-card {
+  background: var(--white);
+  padding: 2.5rem;
+}
+
+.proof-card h3 {
+  font-family: var(--serif);
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1;
+  color: var(--red);
+  margin-bottom: 1rem;
+}
+
+.proof-label {
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin-bottom: 0.75rem;
+}
+
+.proof-text {
+  color: var(--ink-mid);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.campaign-grid,
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 3.5rem;
+  background: var(--red-light);
+}
+
+.campaign-card,
+.testimonial-card {
+  background: var(--white);
+  padding: 2.5rem;
+}
+
+.campaign-card h3,
+.testimonial-card h3 {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  line-height: 1.2;
+  margin-bottom: 0.85rem;
+  color: var(--ink);
+}
+
+.campaign-card p,
+.testimonial-card p {
+  color: var(--ink-mid);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.testimonial-card p {
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: var(--ink);
+}
+
+.testimonial-card h3 {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  font-family: var(--sans);
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.credibility-strip {
+  background: var(--ink);
+  color: var(--yellow);
+  padding: 1.5rem 5rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .proof-section,
+  .testimonial-section {
+    padding: 5rem 2rem;
+  }
+
+  .proof-grid,
+  .campaign-grid,
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .credibility-strip {
+    padding: 1.5rem 2rem;
+  }
+}
+.campaign-metric {
+  display: inline-block;
+  margin-bottom: 1rem;
+  background: var(--yellow);
+  color: var(--ink);
+  padding: 0.35rem 0.8rem;
+  font-size: 0.62rem;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.expertise-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 3rem;
+}
+
+.expertise-strip span {
+  background: var(--blue-light);
+  color: var(--blue);
+  padding: 0.8rem 1.1rem;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.media-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  margin-top: 3.5rem;
+  background: var(--red-light);
+}
+
+@media (max-width: 900px) {
+  .media-stat-grid {
+    grid-template-columns: 1fr;
+  }
+}
